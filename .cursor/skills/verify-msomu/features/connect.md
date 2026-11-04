@@ -19,6 +19,8 @@ Two terminal-style pages (JetBrains Mono, near-black, orange accent) built from 
 1. `curl -fsS http://127.0.0.1:4321/connect | grep 'Founder &amp; Product Builder'`
 2. `curl -fsS http://127.0.0.1:4321/connect/somu.vcf | grep BEGIN:VCARD`
 3. `curl -fsS http://127.0.0.1:4321/follow | grep -e github.com/msomu -e whatsapp.com/channel`
+4. `curl -fsSi -H 'Accept: text/markdown' http://127.0.0.1:4321/connect`, and the same for `/follow`
+   - **Expect:** HTTP 200, `Content-Type` contains `text/markdown`, body starts with a `# ` heading.
 
 Or run: `.cursor/skills/verify-msomu/scripts/drive.sh connect`
 
