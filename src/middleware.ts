@@ -1,5 +1,6 @@
 import { defineMiddleware } from "astro:middleware";
 import { MARKDOWN_TYPE, negotiateAccept } from "./utils/accept.ts";
+import { BOOKING_REDIRECT_STATUS, bookingRedirect } from "./utils/booking.ts";
 import { resolvePageMarkdown } from "./utils/page-markdown.ts";
 import {
 	markdownAlternatePath,
@@ -24,6 +25,12 @@ function describedByLink(pathname: string): string {
 
 export const onRequest = defineMiddleware(async (context, next) => {
 	const pathname = context.url.pathname;
+
+	// /book is the one link to share for booking a call.
+	const bookingTarget = bookingRedirect(pathname);
+	if (bookingTarget) {
+		return context.redirect(bookingTarget, BOOKING_REDIRECT_STATUS);
+	}
 
 	// Writings moved from /writings/{id} to /{id}. Redirect before content
 	// negotiation so /writings/{id}.md lands on /{id}.md, not on a 404 body.
