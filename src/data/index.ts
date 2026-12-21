@@ -11,6 +11,13 @@ export const PERSON_DESCRIPTION =
 export const CONTACT_TYPE = "inquiries";
 export const TOPMATE_URL =
 	"https://topmate.io/msomu/2148374?utm_source=public_profile&utm_campaign=msomu";
+/**
+ * Public booking page (30 min Google Meet). Shared as ${SITE_URL}/book, which
+ * redirects here, so the booking tool can change without breaking the link.
+ */
+export const BOOKING_URL =
+	"https://calendar.google.com/calendar/appointments/schedules/AcZssZ0mkr_Ba64X7IW5aoTTAMI-noMkrVHk7kExbD5P3a5ypGmZwqPk-AQGp5gFpLScsOlDFzBIrN2g?gv=true";
+export const BOOKING_PATH = "/book";
 export const YOUTUBE_URL = "https://youtube.com/@somasundaram.m";
 export const WHATSAPP_CHANNEL_URL =
 	"https://whatsapp.com/channel/0029VaGe5nY9sBIAggXBtg2E";

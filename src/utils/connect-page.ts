@@ -10,7 +10,12 @@ import {
 	trackRecord,
 	whatsappUrl,
 } from "../data/connect.ts";
-import { PERSON_NAME, SITE_URL, connectLinks } from "../data/index.ts";
+import {
+	BOOKING_PATH,
+	PERSON_NAME,
+	SITE_URL,
+	connectLinks,
+} from "../data/index.ts";
 
 /** Markdown for /connect: the 1:1 networking card for founders and investors. */
 export function connectPageMarkdown(): string {
@@ -32,6 +37,7 @@ export function connectPageMarkdown(): string {
 		);
 	}
 	lines.push(
+		`- Book a call (30 min): ${SITE_URL}${BOOKING_PATH}`,
 		`- Email: ${CONTACT_EMAIL}`,
 		`- Save contact (vCard): ${SITE_URL}${VCARD_PATH}`,
 		"- LinkedIn: https://www.linkedin.com/in/msomu/",

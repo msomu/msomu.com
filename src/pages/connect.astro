@@ -13,7 +13,7 @@ import {
 	trackRecord,
 	whatsappUrl,
 } from "@data/connect";
-import { PERSON_NAME } from "@data/index";
+import { BOOKING_PATH, PERSON_NAME } from "@data/index";
 
 const [firstName, ...rest] = PERSON_NAME.split(" ");
 const lastName = rest.join(" ");
@@ -26,6 +26,13 @@ const rows = [
 		href: VCARD_PATH,
 		trailing: "↓",
 		download: "somasundaram-mahesh.vcf",
+	},
+	{
+		id: "calendar" as const,
+		label: "Book a call",
+		note: "30 min on Google Meet",
+		href: BOOKING_PATH,
+		trailing: "↗",
 	},
 	{
 		id: "email" as const,

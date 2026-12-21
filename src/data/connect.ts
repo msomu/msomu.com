@@ -81,6 +81,7 @@ export const products: Product[] = [
 
 export type ConnectIcon =
 	| "contact"
+	| "calendar"
 	| "email"
 	| "slides"
 	| "youtube"
