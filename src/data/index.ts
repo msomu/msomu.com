@@ -5,9 +5,9 @@ export const SITE_URL = "https://www.msomu.com";
 export const PERSON_NAME = "Somasundaram Mahesh";
 export const PERSON_ALTERNATE_NAMES = ["msomu", "somu"] as const;
 export const PERSON_EMAIL = "msomasundaram93@gmail.com";
-export const PERSON_JOB_TITLE = "Founding AI Engineer";
+export const PERSON_JOB_TITLE = "AI Engineer";
 export const PERSON_DESCRIPTION =
-	"Founding AI Engineer at AGI Inc. Co-founder of United by AI. Previously crafted streaming experiences for millions at Disney+Hotstar.";
+	"AI Engineer who builds and manages AI agents. Previously founding engineer at AGI Inc. Co-founder of United by AI. Before that, crafted streaming experiences for millions at Disney+Hotstar.";
 export const CONTACT_TYPE = "inquiries";
 export const TOPMATE_URL =
 	"https://topmate.io/msomu/2148374?utm_source=public_profile&utm_campaign=msomu";

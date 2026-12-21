@@ -45,7 +45,7 @@ export const trackRecord: TrackRecordItem[] = [
 		text: "Shipped streaming to millions at Disney+Hotstar",
 		highlight: "millions",
 	},
-	{ text: "Founding engineer at AGI Inc.", highlight: "AGI Inc." },
+	{ text: "Previously founding engineer at AGI Inc.", highlight: "AGI Inc." },
 	{
 		text: "Took products 0 to 1 with AI agents in the loop",
 		highlight: "0 to 1",
