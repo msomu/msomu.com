@@ -15,7 +15,7 @@ export const TOPMATE_URL =
  * Public booking page on Cal.com. Shared as ${SITE_URL}/book, which
  * redirects here, so the booking tool can change without breaking the link.
  */
-export const BOOKING_URL = "https://cal.com/msomu";
+export const BOOKING_URL = "https://cal.com/msomu/30min";
 export const BOOKING_PATH = "/book";
 export const YOUTUBE_URL = "https://youtube.com/@somasundaram.m";
 export const WHATSAPP_CHANNEL_URL =
