@@ -37,7 +37,7 @@ export function connectPageMarkdown(): string {
 		);
 	}
 	lines.push(
-		`- Book a call (30 min): ${SITE_URL}${BOOKING_PATH}`,
+		`- Book a call: ${SITE_URL}${BOOKING_PATH}`,
 		`- Email: ${CONTACT_EMAIL}`,
 		`- Save contact (vCard): ${SITE_URL}${VCARD_PATH}`,
 		"- LinkedIn: https://www.linkedin.com/in/msomu/",

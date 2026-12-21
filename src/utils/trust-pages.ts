@@ -65,7 +65,7 @@ export const contactPage: TrustPage = {
 			heading: "How to reach him",
 			paragraphs: [
 				`The reliable inbox is ${PERSON_EMAIL}. Use it for speaking invitations, collaboration that already has a concrete ask, corrections to something published here, or privacy requests about this website. Put the reason in the subject line so it can be sorted.`,
-				`For a scheduled conversation, book a free 30 minute call at ${SITE_URL}${BOOKING_PATH}. For a paid mentoring session, use Topmate: ${TOPMATE_URL}. Either is the right path when you want a 1:1 and do not already have an introduction.`,
+				`For a scheduled conversation, book a free call at ${SITE_URL}${BOOKING_PATH}. For a paid mentoring session, use Topmate: ${TOPMATE_URL}. Either is the right path when you want a 1:1 and do not already have an introduction.`,
 			],
 		},
 		{
