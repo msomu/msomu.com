@@ -22,7 +22,7 @@ Two terminal-style pages (JetBrains Mono, near-black, orange accent) built from 
 4. `curl -fsSi -H 'Accept: text/markdown' http://127.0.0.1:4321/connect`, and the same for `/follow`
    - **Expect:** HTTP 200, `Content-Type` contains `text/markdown`, body starts with a `# ` heading.
 
-Or run: `.cursor/skills/verify-msomu/scripts/drive.sh connect`
+Or run: `.claude/skills/verify-msomu/scripts/drive.sh connect`
 
 ## Gotchas
 

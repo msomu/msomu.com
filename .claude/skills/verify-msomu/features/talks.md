@@ -39,7 +39,7 @@ Click **talks** in the header. Open a talk card’s slide link to view the Revea
    - `GET /api/live/set-goal-start-loop-sleep/ws?room=abcdefghijkl` — **Expect:** HTTP 426 (no WebSocket upgrade).
    - `GET /api/live/unknown-talk/notes` — **Expect:** HTTP 404.
 
-Or run: `.cursor/skills/verify-msomu/scripts/drive.sh talks`
+Or run: `.claude/skills/verify-msomu/scripts/drive.sh talks`
 
 ## Gotchas
 

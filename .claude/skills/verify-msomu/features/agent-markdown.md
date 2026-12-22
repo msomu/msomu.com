@@ -24,7 +24,7 @@ Not a human UI flow — HTTP clients set `Accept: text/markdown` or fetch `/abou
 4. `curl -sS -H 'Accept: text/markdown' -o evidence/not-found.md http://127.0.0.1:4321/some-path-that-does-not-exist`
    - **Expect:** HTTP 404, body starts with `# Not found` and links `llms.txt` and the sitemap.
 
-Or run: `.cursor/skills/verify-msomu/scripts/drive.sh agent-markdown`
+Or run: `.claude/skills/verify-msomu/scripts/drive.sh agent-markdown`
 
 ## Gotchas
 

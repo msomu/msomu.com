@@ -25,7 +25,7 @@ Open the site root `/` from any inbound link or type the origin in a browser. No
 4. `grep 'id="social-links"' evidence/homepage.html`
    - **Expect:** match (outbound social URLs).
 
-Or run: `.cursor/skills/verify-msomu/scripts/drive.sh homepage`
+Or run: `.claude/skills/verify-msomu/scripts/drive.sh homepage`
 
 ## Gotchas
 

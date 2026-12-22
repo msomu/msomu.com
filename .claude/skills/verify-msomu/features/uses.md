@@ -21,7 +21,7 @@ Click **uses** in the header.
 3. `curl -fsS -D evidence/uses-md.headers -o evidence/uses.md http://127.0.0.1:4321/uses.md`
    - **Expect:** HTTP 200, `Content-Type` contains `text/markdown`, body starts with `# Tools I use`.
 
-Or run: `.cursor/skills/verify-msomu/scripts/drive.sh uses`
+Or run: `.claude/skills/verify-msomu/scripts/drive.sh uses`
 
 ## Gotchas
 

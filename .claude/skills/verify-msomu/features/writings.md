@@ -24,7 +24,7 @@ Click **writings** in the header or **View all posts** on the homepage. Open any
 4. `curl -sS -o /dev/null -w '%{http_code} %{redirect_url}' --max-redirs 0 http://127.0.0.1:4321/writings/<slug>`
    - **Expect:** `308` and redirect URL ending in `/<slug>`.
 
-Or run: `.cursor/skills/verify-msomu/scripts/drive.sh writings`
+Or run: `.claude/skills/verify-msomu/scripts/drive.sh writings`
 
 ## Gotchas
 
