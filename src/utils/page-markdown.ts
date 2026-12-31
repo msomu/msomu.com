@@ -121,7 +121,7 @@ const STATIC_MARKDOWN: Record<string, () => string> = {
 			"",
 			`Press photos for publications that want to mention ${PERSON_NAME}. Bios live on the about page. Social URLs live on the follow page.`,
 			"",
-			`- Portraits: ${SITE_URL}/images/portrait-1.jpg, ${SITE_URL}/images/portrait-2.jpg, ${SITE_URL}/images/portrait-3.jpg`,
+			`- Portraits: ${SITE_URL}/images/portrait-4.jpg, ${SITE_URL}/images/portrait-1.jpg, ${SITE_URL}/images/portrait-2.jpg`,
 			`- About: ${SITE_URL}/about.md`,
 			`- Follow: ${SITE_URL}/follow.md`,
 			`- Connect: ${SITE_URL}/connect.md`,
