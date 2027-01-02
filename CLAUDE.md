@@ -55,6 +55,7 @@ Content is sorted by `pubDate` (newest first) on listing pages.
 - `/uses` — Tools/hardware page
 - `/connect` — Founder / investor contact card (WhatsApp, vCard at `/connect/somu.vcf`, email, track record); `/connect/qr` is a full-screen QR to it. Data in `src/data/connect.ts`
 - `/follow` — Talk-audience page: slides, YouTube, WhatsApp channel, writings, socials
+- `/workshops` — Paid AI workshops for companies: formats and booking. Fees are not shown on purpose. All copy in `src/data/workshops.ts`
 - `/talks` — Talks listing (prerendered) and reveal decks under `/talks/{slug}/` (static assets)
 - `/projects` — Projects listing and detail pages
 - `/projects/toongen/*` — Standalone project landing pages (privacy policy, terms of service)
