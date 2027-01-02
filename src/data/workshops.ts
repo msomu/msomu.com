@@ -30,15 +30,16 @@ export const workshopFormats = [
 		name: "Half day",
 		time: "About 3 hours, or two 90-minute sessions",
 		group: "Up to 50 people",
-		fee: "₹50,000",
 	},
 	{
 		name: "Full day",
 		time: "About 6 hours",
 		group: "Up to 50 people",
-		fee: "₹80,000",
 	},
 ] as const;
+
+export const WORKSHOP_QUOTE =
+	"Ask me for a quote. Tell me your team size and the format you want, and I'll send you the fee.";
 
 export const workshopTerms = [
 	"The fee includes the prep call, slides and a follow-up call two weeks later.",
@@ -77,12 +78,13 @@ export function workshopsPageMarkdown(): string {
 		"",
 		WORKSHOP_AUDIENCE,
 		"",
-		"## Price",
+		"## Formats",
 		"",
 		...workshopFormats.map(
-			(format) =>
-				`- ${format.name}: ${format.fee}. ${format.time}. ${format.group}.`,
+			(format) => `- ${format.name}: ${format.time}. ${format.group}.`,
 		),
+		"",
+		WORKSHOP_QUOTE,
 		"",
 		...workshopTerms.map((term) => `- ${term}`),
 		"",

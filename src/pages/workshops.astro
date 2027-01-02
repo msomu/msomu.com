@@ -6,6 +6,7 @@ import {
 	WORKSHOP_EMAIL,
 	WORKSHOP_HOST,
 	WORKSHOP_INTRO,
+	WORKSHOP_QUOTE,
 	WORKSHOP_TALK_PATH,
 	WORKSHOP_TITLE,
 	workshopFormats,
@@ -27,7 +28,7 @@ const secondary =
 	heading='ai workshops'>
 	<p>{WORKSHOP_INTRO}</p>
 	<div class='not-prose my-8 flex flex-col gap-3 sm:flex-row'>
-		<a href={workshopMailto()} class={primary}>Email me about a date</a>
+		<a href={workshopMailto()} class={primary}>Ask for a quote</a>
 		<a href={BOOKING_PATH} class={secondary}>Book a call</a>
 	</div>
 
@@ -43,15 +44,14 @@ const secondary =
 	</ol>
 	<p>{WORKSHOP_AUDIENCE}</p>
 
-	<h2>Price</h2>
+	<h2>Formats</h2>
 	<div class='not-prose my-6 grid gap-4 sm:grid-cols-2'>
 		{
 			workshopFormats.map((format) => (
 				<div class='flex flex-col gap-1 rounded border border-gray-300 p-5 dark:border-gray-700'>
-					<h3 class='text-base font-medium text-gray-700 dark:text-gray-300'>
+					<h3 class='mb-2 text-3xl font-medium tracking-tight'>
 						{format.name}
 					</h3>
-					<p class='mb-2 text-4xl font-medium tracking-tight'>{format.fee}</p>
 					<p class='text-base text-gray-700 dark:text-gray-400'>
 						{format.time}
 					</p>
@@ -62,6 +62,7 @@ const secondary =
 			))
 		}
 	</div>
+	<p>{WORKSHOP_QUOTE}</p>
 	<ul>
 		{workshopTerms.map((term) => <li>{term}</li>)}
 	</ul>

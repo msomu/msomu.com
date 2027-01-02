@@ -69,7 +69,7 @@ export function buildLlmsTxt(input: {
 					title: "AI workshops",
 					url: `${SITE_URL}/workshops.md`,
 					notes:
-						"Paid, hands-on AI workshops for company teams: format, price and how to book.",
+						"Paid, hands-on AI workshops for company teams: formats and how to book.",
 				},
 				{
 					title: "Writings",
