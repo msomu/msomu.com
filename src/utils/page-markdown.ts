@@ -6,6 +6,7 @@ import {
 	SITE_TITLE,
 	SITE_URL,
 } from "../data/index.ts";
+import { workshopsPageMarkdown } from "../data/workshops.ts";
 import { connectPageMarkdown, followPageMarkdown } from "./connect-page.ts";
 import { stripMdxNoise } from "./mdx-body.ts";
 import { notFoundPage } from "./not-found.ts";
@@ -130,6 +131,7 @@ const STATIC_MARKDOWN: Record<string, () => string> = {
 		].join("\n"),
 	"/connect": () => connectPageMarkdown(),
 	"/follow": () => followPageMarkdown(),
+	"/workshops": () => workshopsPageMarkdown(),
 };
 
 async function homeMarkdown(): Promise<string> {

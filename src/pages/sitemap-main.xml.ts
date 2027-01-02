@@ -68,6 +68,13 @@ export const GET: APIRoute = async () => {
       </url>
 
       <url>
+        <loc>${new URL("/workshops", import.meta.env.SITE).href}</loc>
+        <lastmod>${new Date().toISOString()}</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+      </url>
+
+      <url>
         <loc>${new URL("/resources", import.meta.env.SITE).href}</loc>
         <lastmod>${new Date().toISOString()}</lastmod>
         <changefreq>monthly</changefreq>

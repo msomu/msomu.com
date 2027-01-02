@@ -66,6 +66,12 @@ export function buildLlmsTxt(input: {
 						"Public social profiles including YouTube and the WhatsApp channel, plus talk slides and writing.",
 				},
 				{
+					title: "AI workshops",
+					url: `${SITE_URL}/workshops.md`,
+					notes:
+						"Paid, hands-on AI workshops for company teams: format, price and how to book.",
+				},
+				{
 					title: "Writings",
 					url: `${SITE_URL}/writings.md`,
 					notes:
